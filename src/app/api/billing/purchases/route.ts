@@ -2,7 +2,7 @@ import { requireLogtoUser } from "@/lib/auth/session";
 import { db } from "@/lib/billing/db";
 import { getOrCreateCustomer } from "@/lib/billing/customer";
 import { REFERRAL_REWARD_PREFIX } from "@/lib/billing/referrals";
-import { ENTROPY_REFUND_PREFIX } from "@/lib/billing/ledgerReasons";
+import { ENTROPY_REFUND_PREFIX, QUANTUM_JOB_REFUND_PREFIX } from "@/lib/billing/ledgerReasons";
 import { TRANSFER_RECEIVED_PREFIX } from "@/lib/billing/transferCredits";
 import { NextResponse } from "next/server";
 
@@ -39,6 +39,8 @@ export async function GET() {
           // Entropy refunds return credits an undelivered draw had spent;
           // they would otherwise render as "Credit purchase".
           { reason: { startsWith: ENTROPY_REFUND_PREFIX } },
+          // Same for quantum job refunds.
+          { reason: { startsWith: QUANTUM_JOB_REFUND_PREFIX } },
         ],
       },
     },
