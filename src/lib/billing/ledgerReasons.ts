@@ -6,3 +6,10 @@
 export const ENTROPY_DRAW_PREFIX = "entropy:draw:";
 /** Entropy-platform refunds of undelivered draws: "entropy:refund:<mode>". */
 export const ENTROPY_REFUND_PREFIX = "entropy:refund:";
+/**
+ * Quantum-platform refunds of a per-job charge whose job was refused, never
+ * sent, or cancelled before it ran: "quantum_job_refund:<backend>". Like an
+ * entropy refund it only returns credits already spent, so it must never
+ * count as a purchase or unlock real hardware.
+ */
+export const QUANTUM_JOB_REFUND_PREFIX = "quantum_job_refund:";

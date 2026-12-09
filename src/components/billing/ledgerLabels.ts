@@ -39,6 +39,7 @@ export function ledgerLabel(e: WalletEntry): string {
   }
   if (r.startsWith("referral_reward:")) return "Referral reward";
   if (r.startsWith("quantum_job:")) return "Quantum job";
+  if (r.startsWith("quantum_job_refund:")) return "Quantum job refund";
   if (r.startsWith("reservation:")) return "Reservation";
   if (r.startsWith("entropy_withdraw:")) return "Entropy withdrawal";
   return r;

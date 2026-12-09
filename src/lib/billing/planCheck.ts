@@ -1,6 +1,6 @@
 import { Customer } from "@prisma/client";
 import { db } from "@/lib/billing/db";
-import { ENTROPY_REFUND_PREFIX } from "@/lib/billing/ledgerReasons";
+import { ENTROPY_REFUND_PREFIX, QUANTUM_JOB_REFUND_PREFIX } from "@/lib/billing/ledgerReasons";
 import { REFERRAL_REWARD_PREFIX } from "@/lib/billing/referrals";
 
 /**
@@ -72,6 +72,7 @@ export async function hasUnlockedCredits(customerId: string): Promise<boolean> {
         OR: [
           { reason: { startsWith: REFERRAL_REWARD_PREFIX } },
           { reason: { startsWith: ENTROPY_REFUND_PREFIX } },
+          { reason: { startsWith: QUANTUM_JOB_REFUND_PREFIX } },
         ],
       },
     },
