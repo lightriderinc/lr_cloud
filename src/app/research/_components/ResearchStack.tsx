@@ -55,11 +55,8 @@ const LAYERS: {
 export default function ResearchStack() {
   return (
     <section className="grid gap-10 lg:grid-cols-[2fr_3fr]">
-      <SectionHeading title="How it fits together">
-        Light Rider&apos;s products and research form one stack, from the
-        physical link up to AI. Each layer builds on the ones below it: PQC
-        keys are made from checked quantum randomness, and the same randomness
-        feeds the synthetic data research.
+      <SectionHeading title="Light Rider's security architecture">
+        Strategic technology architecture encompassing existing products and research-stage capabilities.
       </SectionHeading>
 
       <div>

@@ -14,8 +14,6 @@ export default function ResearchAreas() {
   return (
     <section>
       <SectionHeading title="Current research">
-        One programme protects the computations running on quantum computers.
-        The other uses ideas from quantum physics to generate data for AI.
       </SectionHeading>
 
       <div className="grid gap-4 md:grid-cols-2">
