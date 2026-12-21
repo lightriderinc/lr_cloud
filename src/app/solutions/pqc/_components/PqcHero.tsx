@@ -1,4 +1,3 @@
-import GetStartedActions from "@/components/solutions/GetStartedActions";
 import HeroLockField from "@/components/solutions/HeroLockField";
 import PageHero from "@/components/solutions/PageHero";
 import LRLinkButton from "@/components/ui/LRLinkButton";
@@ -52,7 +51,9 @@ export default function PqcHero() {
       </div>
 
       <div className="flex flex-wrap items-center gap-3">
-        <GetStartedActions solution="pqc" />
+        <LRLinkButton href={SOLUTIONS.pqc.link} external>
+          Launch platform
+        </LRLinkButton>
         <LRLinkButton href={DOCS_URL} variant="secondary-outline" external>
           Documentation
         </LRLinkButton>
