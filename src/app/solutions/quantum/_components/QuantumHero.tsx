@@ -1,4 +1,3 @@
-import GetStartedActions from "@/components/solutions/GetStartedActions";
 import PageHero from "@/components/solutions/PageHero";
 import LRLinkButton from "@/components/ui/LRLinkButton";
 import { DOCS_URL, SOLUTIONS } from "@/lib/solutions";
@@ -57,7 +56,9 @@ export default function QuantumHero() {
       </div>
 
       <div className="flex flex-wrap items-center gap-3">
-        <GetStartedActions solution="quantum" />
+        <LRLinkButton href={SOLUTIONS.quantum.link} external>
+          Launch platform
+        </LRLinkButton>
         <LRLinkButton href={DOCS_URL} variant="secondary-outline" external>
           Documentation
         </LRLinkButton>

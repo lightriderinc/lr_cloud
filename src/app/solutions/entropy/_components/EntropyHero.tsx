@@ -1,4 +1,3 @@
-import GetStartedActions from "@/components/solutions/GetStartedActions";
 import PageHero from "@/components/solutions/PageHero";
 import LRLinkButton from "@/components/ui/LRLinkButton";
 import { DOCS_URL, SOLUTIONS } from "@/lib/solutions";
@@ -64,7 +63,9 @@ export default function EntropyHero() {
       </div>
 
       <div className="flex flex-wrap items-center gap-3">
-        <GetStartedActions solution="entropy" />
+        <LRLinkButton href={SOLUTIONS.entropy.link} external>
+          Launch platform
+        </LRLinkButton>
         <LRLinkButton
           href={DOCS_URL}
           variant="secondary-outline"
