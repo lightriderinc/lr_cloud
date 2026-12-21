@@ -1,6 +1,6 @@
 import type { IconType } from "react-icons";
 import { GiPerspectiveDiceSixFacesRandom } from "react-icons/gi";
-import { MdCloudQueue, MdShield } from "react-icons/md";
+import { MdCloudQueue, MdScience, MdShield } from "react-icons/md";
 import { TbAtom2Filled } from "react-icons/tb";
 
 
@@ -103,15 +103,17 @@ export const SOLUTION_LIST: Solution[] = [
   SOLUTIONS.pqc,
 ];
 
-/** Main navigation, shared by the desktop header and the mobile menu. */
-export const MAIN_NAV: {
+export interface NavItem {
   /** Compact header label. */
   label: string;
   /** Full mobile-menu label. */
   name: string;
   href: string;
   icon: IconType;
-}[] = [
+}
+
+/** Overview and the solution pages: the header's first group. */
+export const PRODUCT_NAV: NavItem[] = [
   { label: "Overview", name: "Overview", href: "/", icon: MdCloudQueue },
   ...SOLUTION_LIST.map((s) => ({
     label: s.navLabel,
@@ -120,3 +122,11 @@ export const MAIN_NAV: {
     icon: s.icon,
   })),
 ];
+
+/** Research and other resources: the header's second group, followed by Docs. */
+export const RESOURCE_NAV: NavItem[] = [
+  { label: "Research", name: "Research", href: "/research", icon: MdScience },
+];
+
+/** Main navigation, shared by the desktop header and the mobile menu. */
+export const MAIN_NAV: NavItem[] = [...PRODUCT_NAV, ...RESOURCE_NAV];
