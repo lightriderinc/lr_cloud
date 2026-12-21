@@ -25,7 +25,7 @@ export default function ResearchAreas() {
             href={area.href}
             className="group flex flex-col border border-gray-50 bg-gray-50 default-radius card-hover-primary"
           >
-            <div className="border-b border-gray-100 bg-white/60 px-8 py-6">{visual}</div>
+            <div className="border-b border-gray-100 bg-white px-8 py-6">{visual}</div>
             <div className="flex flex-1 flex-col gap-2 p-5">
               <h3 className="text-lg font-semibold text-gray-800">{area.name}</h3>
               <p className="text-sm text-gray-600">{area.summary}</p>
